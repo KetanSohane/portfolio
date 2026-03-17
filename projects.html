@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Ketan Sohane</title>
+  <link rel="stylesheet" href="style.css">
+ <script src="script.js"></script>
+
+  <style>
+    /* --- Extra Project Page Styling --- */
+    .projects-section {
+      margin-top: 40px;
+    }
+
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .project-card {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 20px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 6px 16px rgba(79, 156, 255, 0.3);
+    }
+
+    .project-card h3 {
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    .project-card .tags {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .project-card p {
+      color: var(--text);
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">Ketan Sohane</div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html" class="active">Projects</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main class="container">
+    <section class="projects-section">
+      <h2>My Projects</h2>
+
+      <div class="project-grid">
+        <div class="project-card">
+          <h3>Smart IoT Home System</h3>
+          <span class="tags">IoT | Embedded Systems</span>
+          <p>Designed an IoT-based smart home system that automates lighting and temperature control using sensors and cloud integration.</p>
+        </div>
+
+        <div class="project-card">
+          <h3>Portfolio Website</h3>
+          <span class="tags">HTML | CSS | JavaScript</span>
+          <p>Created a personal portfolio website to showcase my skills, achievements, and projects in a modern and responsive layout.</p>
+        </div>
+
+        <div class="project-card">
+          <h3>Library Management System</h3>
+          <span class="tags">Java | MySQL</span>
+          <p>Developed a Java-based system to manage book inventory, borrowing, and returns using a connected MySQL database.</p>
+        </div>
+
+        <div class="project-card">
+          <h3>Weather Forecast App</h3>
+          <span class="tags">React | API Integration</span>
+          <p>Built a weather forecast app that fetches real-time weather data using OpenWeather API and displays results in a user-friendly UI.</p>
+        </div>
+
+        <div class="project-card">
+          <h3>Chat Application</h3>
+          <span class="tags">Java | Socket Programming</span>
+          <p>Implemented a simple client-server chat app using Java sockets to enable real-time communication between users.</p>
+        </div>
+
+        <div class="project-card">
+          <h3>Expense Tracker</h3>
+          <span class="tags">JavaScript | Local Storage</span>
+          <p>Developed an expense tracker web app to manage daily spending, store data locally, and visualize expenses dynamically.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    © 2025 Ketan Sohane — Built with ❤️
+  </footer>
+</body>
+</html>
